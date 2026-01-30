@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+.env.local
+
+# Obsidian workspace and cache (user-specific)
+AI_Employee_Vault/.obsidian/workspace*
+AI_Employee_Vault/.obsidian/cache*
+AI_Employee_Vault/.obsidian/workspace.json
+AI_Employee_Vault/.obsidian/graph.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
